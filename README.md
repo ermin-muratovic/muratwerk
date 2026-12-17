@@ -1,16 +1,16 @@
-# muratec
+# muratwerk
 
-**Muratec ENI** — IT Consulting & Business Automation  
-Website: [muratec.pt](https://muratec.pt) | Fallback: [ermin-muratovic.github.io/muratec](https://ermin-muratovic.github.io/muratec)
+**Muratwerk ENI** — IT Consulting & Business Automation  
+Website: [muratwerk.com](https://muratwerk.com) | Fallback: [ermin-muratovic.github.io/muratwerk](https://ermin-muratovic.github.io/muratwerk)
 
 ---
 
 ## Deploy
 
 GitHub Pages is configured to serve from the `main` branch root.  
-Custom domain: `muratec.pt` (set via `CNAME` file).
+Custom domain: `muratwerk.com` (set via `CNAME` file).
 
-## DNS Setup (muratec.pt → GitHub Pages)
+## DNS Setup (muratwerk.com → GitHub Pages)
 
 Add these records at your domain registrar:
 
@@ -22,7 +22,7 @@ A     @     185.199.111.153
 CNAME www   ermin-muratovic.github.io
 ```
 
-Then in GitHub repo Settings → Pages → Custom domain → type `muratec.pt` → Save.  
+Then in GitHub repo Settings → Pages → Custom domain → type `muratwerk.com` → Save.  
 Enable "Enforce HTTPS" once DNS propagates (~10–30 min).
 
 ## Stack
@@ -33,5 +33,5 @@ Enable "Enforce HTTPS" once DNS propagates (~10–30 min).
 
 ## Entity
 
-Muratec ENI · NIF 332987493 · EU VAT PT332987493  
+Muratwerk ENI · NIF 332987493 · EU VAT PT332987493  
 Avenida Brasília 36, R/C Dto, 2780-207 Oeiras, Portugal
